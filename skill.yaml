@@ -1,0 +1,6 @@
+name: "text_to_script"
+title: "文本转剧本"
+version: "v1.2"
+description: "把小说、文章、故事、短文或梗概改编成符合 AIGC 视频创作链交接规范的标准剧本：先拆解原文并做改编判断，再交改编取舍表，按集分场写动作行与台词（设定落成可见动作、台词按时长校验、每场带收尾状态），最后过编剧审稿自检，交付标准剧本与项目状态文件初版，供资产与分镜 skill 直接使用。"
+category: "Work and knowledge"
+include_in_prompt: true
